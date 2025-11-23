@@ -1,0 +1,53 @@
+name: hello_worldsae7
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Base de données ---
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.2
+
+  # --- Gestion des images ---
+  image_picker: ^1.0.7
+
+  # --- UI & Animations ---
+  google_fonts: ^6.1.0
+  animate_do: ^3.3.4
+  fl_chart: ^0.68.0
+
+  # --- Export de données ---
+  csv: ^6.0.0
+  pdf: ^3.10.5
+  printing: ^5.11.0
+
+  # --- Nouvelles dépendances ---
+  mailer: ^6.1.0
+  random_string: ^2.3.1
+  webview_flutter: ^4.4.2
+
+  # --- Nouvelles dépendances pour PDF et QR codes ---
+  qr_flutter: ^4.1.0
+
+  open_file: ^3.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/fonts/Roboto-Regular.ttf
+    - assets/fonts/Roboto-Bold.ttf
+    - assets/cards/
